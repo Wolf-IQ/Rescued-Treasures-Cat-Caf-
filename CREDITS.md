@@ -1,7 +1,10 @@
 # Image sources and licensing
 
+## PALNV (client-supplied by Katherine Schlintz, 3 Dec 2026)
+- High-res PAL logo (from the "Pal New Logo (Design-7B-2Color)" PDF), Rescued Treasures Cat Café logo
+- 7 team photos (`team-*.webp`), cropped to 4:5. Names and roles still to come.
+
 ## PALNV (client-owned, from palnv.org)
-- PAL logo, Rescued Treasures Cat Café logo
 - Café front windows photo
 - Rescue-room collage, cropped into the 8 gallery photos (`r-*.webp`). These are real rescue cats, unnamed, and labelled as archive photos rather than current listings.
 
@@ -20,3 +23,5 @@ The cutouts were made with rembg (isnet-general-use, alpha matting). Stock cats 
 5. Timezone (assumed Pacific) before adding any live open/closed badge.
 6. Shelterluv feed embed for live adoptable cats.
 7. Session length (shown as one hour).
+8. Team member names and roles for photo captions.
+9. A larger Rescued Treasures logo (the one supplied is 300px wide).

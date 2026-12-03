@@ -6,7 +6,7 @@
 <title>Rescued Treasures Cat Café by PALNV | Las Vegas rescue cat café</title>
 <meta name="description" content="Rescued Treasures is PALNV's free-roaming rescue cat café in Las Vegas. Book a visit, meet adoptable cats and help a rescue cat get home. Design concept.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="assets/img/logo-nobg.png">
+<link rel="icon" href="assets/img/logo-pal.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -172,6 +172,23 @@ a{color:#0B5E43}a:hover{color:#121513}
 .path span{font-size:16px;font-weight:500}
 .sthi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:56px;background:var(--cream);border-radius:28px;padding:28px 34px}
 .sthi p{margin:0;font-size:17px}
+/* team */
+.team{position:relative;background:var(--cream);padding:110px 0 150px}
+.team-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 64px;align-items:end;margin-bottom:60px}
+.team h2{font-size:clamp(42px,5vw,78px)}
+.team-head p{margin:0;font-size:19px;color:var(--ink-2);max-width:30em}
+.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 26px;align-items:start}
+.tm{margin:0;transform:rotate(var(--r,0deg)) translateY(var(--y,0px));transition:transform .35s var(--ease)}
+.tm:hover{transform:rotate(0deg) translateY(calc(var(--y,0px) - 8px))}
+.tm img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--rad,26px);border:7px solid #fff;box-shadow:0 16px 30px rgba(18,21,19,.16);background:#ddd}
+.tm-cta{display:flex;flex-direction:column;justify-content:space-between;gap:20px;aspect-ratio:4/5;border-radius:26px 26px 26px 110px;background:var(--green);padding:28px;text-decoration:none;color:var(--ink);transform:rotate(-1.5deg) translateY(30px);transition:transform .35s var(--ease),background-color .25s}
+.tm-cta:hover{color:var(--ink);background:#1BC08A;transform:rotate(0deg) translateY(22px)}
+.tm-cta .hand{font-size:34px;line-height:1.05}
+.tm-cta b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(28px,2.6vw,40px);letter-spacing:-.03em;line-height:1;display:flex;align-items:center;gap:10px}
+.tm-cta b svg{transition:transform .3s var(--ease)}
+.tm-cta:hover b svg,.tm-cta:focus-visible b svg{transform:translateX(6px)}
+.team .paw{color:var(--green)}
+.team .cnote{margin-top:60px}
 /* help */
 .help{position:relative;background:var(--yellow-l);padding:130px 0 130px}
 .help .wave{top:-1px;color:var(--cream)}
@@ -273,6 +290,13 @@ a{color:#0B5E43}a:hover{color:#121513}
 .path:before{display:none}
 .sthi{grid-template-columns:1fr}
 .help-grid{grid-template-columns:1fr}
+.team-head{grid-template-columns:1fr}
+.team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+.tm{--r:0deg !important;--y:0px !important}
+.tm-cta{transform:none;border-radius:22px 22px 22px 70px;padding:20px}
+.tm-cta:hover{transform:none}
+.tm-cta .hand{font-size:26px}
+.tm-cta b{font-size:24px}
 .help-art{order:-1;width:min(100%,360px);margin:0 auto}
 .visit-grid{grid-template-columns:1fr}
 .ftr-grid{grid-template-columns:1fr 1fr}
@@ -322,7 +346,7 @@ a{color:#0B5E43}a:hover{color:#121513}
 <header class="hdr">
 <div class="wrap hdr-in">
 <a class="brand" href="#top" aria-label="PALNV and Rescued Treasures Cat Café, home">
-<img src="assets/img/logo-nobg.png" alt="PALNV, Protecting Animal Life" width="300" height="196">
+<img src="assets/img/logo-pal.png" alt="PALNV, Protecting Animal Life" width="900" height="482">
 <span>Rescued Treasures<br>Cat Café</span>
 </a>
 <button class="menu-btn" type="button" aria-expanded="false" id="menuBtn" aria-controls="site-nav">
@@ -333,6 +357,7 @@ Menu
 <a href="#cats">Meet the cats</a>
 <a href="#cafe">The café</a>
 <a href="#impact">Our rescue work</a>
+<a href="#team">Our team</a>
 <a href="#help">Get involved</a>
 <a href="#visit">Visit</a>
 <a href="https://www.palnv.org/donate" target="_blank" rel="noopener">Donate</a>
@@ -507,6 +532,32 @@ Menu
 </div>
 </section>
 
+<!-- TEAM -->
+<section class="team" id="team" data-sec="team" aria-labelledby="team-title">
+<div class="wrap">
+<div class="team-head rv" style="--d:0">
+<div>
+<span class="kicker">The humans behind the purrs</span>
+<h2 class="disp" id="team-title">Every rescue starts with a pair of caring hands.</h2>
+</div>
+<p>Meet the PALNV team. They care for every cat that comes through our doors, from the first vet check to adoption day.</p>
+</div>
+<div class="team-grid rv" style="--d:1">
+<figure class="tm" style="--r:-2deg;--y:0px;--rad:999px 999px 26px 26px"><img src="assets/img/team-1.webp" alt="A PALNV team member in cat-print scrubs holding a black and white cat" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:1.5deg;--y:46px;--rad:26px"><img src="assets/img/team-2.webp" alt="A PALNV team member holding a tabby cat" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:-1deg;--y:12px;--rad:26px 26px 90px 26px"><img src="assets/img/team-3.webp" alt="A PALNV team member cuddling a black cat" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:2deg;--y:56px;--rad:26px"><img src="assets/img/team-4.webp" alt="A PALNV team member holding a ginger kitten" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:1.2deg;--y:0px;--rad:26px 90px 26px 26px"><img src="assets/img/team-5.webp" alt="A PALNV team member holding a fluffy cream kitten" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:-1.8deg;--y:30px;--rad:999px 999px 26px 26px"><img src="assets/img/team-6.webp" alt="A PALNV team member holding a grey tabby cat" loading="lazy" width="720" height="900"></figure>
+<figure class="tm" style="--r:1deg;--y:8px;--rad:26px"><img src="assets/img/team-7.webp" alt="A PALNV team member holding two black and white cats" loading="lazy" width="720" height="900"></figure>
+<a class="tm-cta" href="https://www.palnv.org/volunteer" target="_blank" rel="noopener"><span class="hand">Want to join them?</span><b>Volunteer <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></b></a>
+</div>
+
+<div class="cnote"><b>Client to confirm</b>Please send each team member&#39;s name and role so we can caption these photos. The Rescued Treasures logo we received is 300px wide. A larger PNG, SVG or PDF would keep it sharp on big screens.</div>
+
+</div>
+</section>
+
 <!-- HELP -->
 <section class="help" id="help" data-sec="help" aria-labelledby="help-title">
 <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 0h1440v48c-200 36-380 40-560 14S520 20 340 44 120 70 0 40z"></path></svg>
@@ -611,7 +662,7 @@ Menu
 <div class="wrap">
 <div class="ftr-grid">
 <div>
-<div class="plate"><img src="assets/img/logo-nobg.png" alt="PALNV, Protecting Animal Life" width="300" height="196"><img src="assets/img/rtcc.png" alt="Rescued Treasures Cat Café" width="300" height="276"></div>
+<div class="plate"><img src="assets/img/logo-pal.png" alt="PALNV, Protecting Animal Life" width="900" height="482"><img src="assets/img/rtcc.png" alt="Rescued Treasures Cat Café" width="300" height="276"></div>
 <p>PALNV saves domestic cats and kittens who aren&#39;t equipped to survive life on the streets. Nonprofit since 1994, in Las Vegas since 2014.</p>
 </div>
 <div>
@@ -627,6 +678,7 @@ Menu
 <li><a href="https://www.palnv.org/foster" target="_blank" rel="noopener">Foster</a></li>
 <li><a href="https://www.palnv.org/volunteer" target="_blank" rel="noopener">Volunteer</a></li>
 <li><a href="https://www.palnv.org/donate" target="_blank" rel="noopener">Donate</a></li>
+<li><a href="#team">Our team</a></li>
 <li><a href="https://www.palnv.org/cat-help" target="_blank" rel="noopener">Cat help resources</a></li>
 </ul>
 </div>
